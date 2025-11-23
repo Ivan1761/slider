@@ -1,0 +1,172 @@
+@font-face {
+  font-family: "YesevaOne-Regular";
+  src: url("Nunito/YesevaOne-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "NunitoSans-Regular";
+  src: url("Nunito/NunitoSans-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    background-color: #131313;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+
+}
+
+.main_container {
+    display: flex;
+    max-width: 1171px;
+    max-height: 552.28px;
+}
+
+.left_header {
+    display: flex;
+    width: 253px;
+    height: 66px;
+}
+
+
+.left_container {
+    width: 442px;
+    height: 390px;
+    margin-right: 50px;
+}
+
+.left_line {
+    margin-left: 10px;
+    margin-top: 43px;
+    color: #E3B873;
+}
+
+.left_title {
+    font-family: "YesevaOne-Regular";
+    color: #E3B873;
+    font-size: 27px;
+}
+
+hr {
+    border: 1px solid #E3B873;
+}
+
+.left_text {
+    font-family: "NunitoSans-Regular";
+    color: #FFFFFF;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 191%;
+    margin-top: 34px;
+}
+
+.left_bottom {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 30px;
+}
+
+.city,
+.time,
+.apartment,
+.cost {
+    font-family: "YesevaOne-Regular";
+    color: #E3B873;
+}
+
+.items1 {
+    font-family: "NunitoSans-Regular";
+    color: #FFFFFF;
+    font-size: 13px;
+    line-height: 164%;
+}
+
+.text_column {
+    font-family: "NunitoSans-Regular";
+    color: #FFFFFF;
+    margin-top: 9px;
+    font-size: 13px;
+    line-height: 164%;
+    
+}
+
+.right_header {
+    width: 623px;
+    height: 24px;
+    margin-bottom: 53.04px;
+}
+
+.links__line {
+    display: flex;
+    gap: 60.5px;
+
+}
+
+.items {
+    font-family: "YesevaOne-Regular";
+    color: #E3B873;
+    font-size: 14px;
+    line-height: 139%;
+    letter-spacing: 0%;
+}
+
+.items2,
+.items3 {
+    font-family: "YesevaOne-Regular";
+    font-size: 14px;
+    line-height: 139%;
+    letter-spacing: 0%;
+    color: #FFFFFF4D;
+}
+
+
+.slider {
+  margin: 40px auto;
+  text-align: left;
+  color: white;
+  font-family: sans-serif;
+}
+
+
+.controls {
+  margin-top: 79.64px;
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.arrow {
+  font-size: 32px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.dots {
+  display: flex;
+  gap: 10px;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  background: #bbb;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.dot.active {
+  background: white;
+}
+
+
+
+
